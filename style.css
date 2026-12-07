@@ -4,22 +4,21 @@
 :root {
   --ink: #20342e;
   --muted: #455c52;
-  --bg: #fcfdfb;
+  --bg: #fbfefa;
   --line: #d8e4db;
-  --light: #f2f8f2;
+  --light: #eff9ef;
 }
-.hero { background: #f1f8f1; }
-.closing { background: #f1f7f2; }
+.hero { background: #eef9ee; }
+.closing { background: #f2faf2; }
 .deadline.important { background: #fff8ed; }
-.callout { background: #f1f7f2; }
-#housing-tax .detail-body { max-width: 90ch; }
+.callout { background: #f2faf2; }
 
 .encouragement {
   margin: 0 0 18px;
   padding: 12px 16px;
   border-left: 3px solid #aac3ad;
   border-radius: 0 8px 8px 0;
-  background: #f3f8f2;
+  background: #f1fbf0;
   color: var(--muted);
   font-size: 0.9375rem;
 }
