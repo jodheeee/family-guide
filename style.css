@@ -4,22 +4,31 @@
 :root {
   --ink: #20342e;
   --muted: #455c52;
-  --bg: #fbfefa;
-  --line: #d8e4db;
-  --light: #eff9ef;
+  --bg: #fdfefc;
+  --line: #e2ebe2;
+  --light: #f7fbf6;
 }
-.hero { background: #eef9ee; }
-.closing { background: #f2faf2; }
+.hero { background: #f7fbf6; }
+.closing { background: #f8fcf7; }
 .deadline.important { background: #fff8ed; }
-.callout { background: #f2faf2; }
+.callout { background: #f8fcf7; }
 
 .encouragement {
   margin: 0 0 18px;
   padding: 12px 16px;
   border-left: 3px solid #aac3ad;
   border-radius: 0 8px 8px 0;
-  background: #f1fbf0;
+  background: #f8fcf7;
   color: var(--muted);
   font-size: 0.9375rem;
 }
 .sources + .encouragement { margin-top: 24px; }
+
+.primary, .mark {
+  background: #eaf5e9;
+  color: var(--green);
+  border-color: #cadfcb;
+}
+nav a.active, nav a:hover { background: #f0f7ef; }
+.share-bar span:first-child { background: #e6f2e6; color: var(--ink); }
+.share-bar span:last-child { background: #f3f8f3; }
